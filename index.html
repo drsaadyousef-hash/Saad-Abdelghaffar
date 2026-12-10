@@ -1,1 +1,511 @@
-https://github.com/drsaadyousef-hash/Saad-Abdelghaffar/edit/main/index.html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أ.د. سعد محمد عبد الغفار | Prof. Dr. Saad Abdelghaffar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --primary: #13315c;
+      --primary-light: #1e4b8a;
+      --accent: #b47b2b;
+      --text: #1c2430;
+      --muted: #556275;
+      --border: #e1e7f0;
+      --shadow: 0 8px 24px rgba(19, 49, 92, 0.06);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Cairo", "Inter", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    body[dir="ltr"] {
+      font-family: "Inter", "Cairo", sans-serif;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .nav-container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: rgba(255, 255, 255, 0.9);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #ffd180;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 0.35rem 0.95rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.26);
+      transform: translateY(-1px);
+    }
+
+    .hero {
+      background: linear-gradient(160deg, #0f2749 0%, #193e73 60%, #235294 100%);
+      color: #ffffff;
+      padding: 3.5rem 1.25rem;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .hero-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(180, 123, 43, 0.25);
+      border: 1px solid rgba(255, 209, 128, 0.45);
+      color: #ffe2ad;
+      padding: 0.25rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.6vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      max-width: 780px;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.05rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.3rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: #9b6720;
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      color: #ffffff;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    main {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3.5rem;
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 6px;
+      height: 22px;
+      background: var(--accent);
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .item-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.35rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .item-card:hover {
+      transform: translateY(-2px);
+      border-color: #c5d3e8;
+    }
+
+    .item-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .item-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 0.65rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary-light);
+      background: #edf3fc;
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .contact-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-list a,
+    .contact-list span.val {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: var(--primary);
+      color: rgba(255, 255, 255, 0.85);
+      text-align: center;
+      padding: 1.35rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body dir="rtl">
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand" data-i18n="brand">أ.د. سعد محمد عبد الغفار</a>
+      <nav>
+        <a href="#about" data-i18n="navAbout">النبذة</a>
+        <a href="#research" data-i18n="navResearch">التخصص والأبحاث</a>
+        <a href="#activities" data-i18n="navActivities">المحاضرات والأنشطة</a>
+        <a href="#contact" data-i18n="navContact">التواصل</a>
+        <button type="button" class="lang-btn" id="langToggle" onclick="toggleLanguage()">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <span class="hero-tag" data-i18n="heroTag">أستاذ البلاغة وتحليل الخطاب — جامعة الوادي الجديد</span>
+      <h1 data-i18n="heroTitle">أ.د. سعد محمد عبد الغفار يوسف</h1>
+      <p data-i18n="heroSubtitle">
+        أستاذ دكتور بقسم اللغة العربية وآدابها بكلية الآداب، جامعة الوادي الجديد، وباحث في البلاغة الإدراكية والعرفانية، وتحليل الخطاب، واللسانيات الجنائية والقضائية، والسيميائيات، والتداولية، وتعليم العربية للناطقين بغيرها.
+      </p>
+      <div class="hero-actions">
+        <a href="#research" class="btn btn-primary" data-i18n="ctaResearch">استعراض الأبحاث والمؤلفات</a>
+        <a href="#contact" class="btn btn-outline" data-i18n="ctaContact">بيانات التواصل الأكاديمي</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="about">
+      <h2 class="section-title" data-i18n="aboutTitle">نبذة أكاديمية</h2>
+      <div class="card">
+        <p data-i18n="aboutText">
+          حصل على الليسانس (1995) والماجستير (2003) والدكتوراه (2008) في اللغة العربية وآدابها من جامعة الإسكندرية، وترقى إلى درجة الأستاذية في جامعة الوادي الجديد (2024). يجمع عمله الأكاديمي بين التراث البلاغي والنقدي العربي والمقاربات المعاصرة في اللسانيات المعرفية والسيميائيات وتحليل الخطاب، كما يشغل مهام تنسيق العلاقات الدولية بجامعة الوادي الجديد والمشاركة في اللجان والمحافل العلمية والبحثية الإقليمية والدولية.
+        </p>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2 class="section-title" data-i18n="researchTitle">مجالات التخصص والأبحاث والمؤلفات</h2>
+      <div class="grid">
+        <article class="item-card">
+          <h3 data-i18n="r1Title">البلاغة الإدراكية وتحليل الخطاب</h3>
+          <p data-i18n="r1Desc">دراسة الاستعارة والبنية التصورية والسياق في النصوص التراثية والقرآنية والخطابات المعاصرة.</p>
+          <span class="badge" data-i18n="r1Badge">البلاغة واللسانيات المعرفية</span>
+        </article>
+
+        <article class="item-card">
+          <h3 data-i18n="r2Title">اللسانيات والسيميائيات الجنائية</h3>
+          <p data-i18n="r2Desc">تحليل العلامات والأدلة اللغوية والسيميائية والخطابية في السياقات الجنائية والقضائية والتداولية.</p>
+          <span class="badge" data-i18n="r2Badge">مؤلفات ودراسات تطبيقية</span>
+        </article>
+
+        <article class="item-card">
+          <h3 data-i18n="r3Title">الدراسات القرآنية والدلالية</h3>
+          <p data-i18n="r3Desc">أبحاث في البنية المفهومية والاكتساب المعرفي وسيرورة السياق والتحولات الدلالية عبر الزمن.</p>
+          <span class="badge" data-i18n="r3Badge">أبحاث محكّمة</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="activities">
+      <h2 class="section-title" data-i18n="activitiesTitle">المحاضرات والمشاركات العلمية</h2>
+      <div class="grid">
+        <article class="item-card">
+          <h3 data-i18n="a1Title">المؤتمرات والندوات الدولية</h3>
+          <p data-i18n="a1Desc">مشاركات بحثية ومحاضرات في مؤتمرات اللغة العربية والدراسات القرآنية والعلوم الإنسانية في مصر والخارج.</p>
+        </article>
+
+        <article class="item-card">
+          <h3 data-i18n="a2Title">التحكيم العلمي والإشراف الأكاديمي</h3>
+          <p data-i18n="a2Desc">الإشراف على الرسائل العلمية ومناقشتها وتحكيم بحوث الترقية العلمية في التخصصات الأدبية والبلاغية.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title" data-i18n="contactTitle">التواصل والروابط الأكاديمية</h2>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label" data-i18n="cRepoLabel">مستودع الأعمال على GitHub</span>
+          <a href="https://github.com/drsaadyousef-hash/Saad-Abdelghaffar" target="_blank" rel="noopener noreferrer">drsaadyousef-hash/Saad-Abdelghaffar</a>
+        </li>
+        <li>
+          <span class="contact-label" data-i18n="cOrcidLabel">معرّف الباحث (ORCID)</span>
+          <a href="https://orcid.org/0000-0003-1808-6351" target="_blank" rel="noopener noreferrer">0000-0003-1808-6351</a>
+        </li>
+        <li>
+          <span class="contact-label" data-i18n="cAffilLabel">المؤسسة الأكاديمية</span>
+          <span class="val" data-i18n="cAffilVal">جامعة الوادي الجديد — مصر</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footerText">© أ.د. سعد محمد عبد الغفار يوسف — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script>
+    const translations = {
+      ar: {
+        docTitle: "أ.د. سعد محمد عبد الغفار | Prof. Dr. Saad Abdelghaffar",
+        btnText: "English",
+        brand: "أ.د. سعد محمد عبد الغفار",
+        navAbout: "النبذة",
+        navResearch: "التخصص والأبحاث",
+        navActivities: "المحاضرات والأنشطة",
+        navContact: "التواصل",
+        heroTag: "أستاذ البلاغة وتحليل الخطاب — جامعة الوادي الجديد",
+        heroTitle: "أ.د. سعد محمد عبد الغفار يوسف",
+        heroSubtitle: "أستاذ دكتور بقسم اللغة العربية وآدابها بكلية الآداب، جامعة الوادي الجديد، وباحث في البلاغة الإدراكية والعرفانية، وتحليل الخطاب، واللسانيات الجنائية والقضائية، والسيميائيات، والتداولية، وتعليم العربية للناطقين بغيرها.",
+        ctaResearch: "استعراض الأبحاث والمؤلفات",
+        ctaContact: "بيانات التواصل الأكاديمي",
+        aboutTitle: "نبذة أكاديمية",
+        aboutText: "حصل على الليسانس (1995) والماجستير (2003) والدكتوراه (2008) في اللغة العربية وآدابها من جامعة الإسكندرية، وترقى إلى درجة الأستاذية في جامعة الوادي الجديد (2024). يجمع عمله الأكاديمي بين التراث البلاغي والنقدي العربي والمقاربات المعاصرة في اللسانيات المعرفية والسيميائيات وتحليل الخطاب، كما يشغل مهام تنسيق العلاقات الدولية بجامعة الوادي الجديد والمشاركة في اللجان والمحافل العلمية والبحثية الإقليمية والدولية.",
+        researchTitle: "مجالات التخصص والأبحاث والمؤلفات",
+        r1Title: "البلاغة الإدراكية وتحليل الخطاب",
+        r1Desc: "دراسة الاستعارة والبنية التصورية والسياق في النصوص التراثية والقرآنية والخطابات المعاصرة.",
+        r1Badge: "البلاغة واللسانيات المعرفية",
+        r2Title: "اللسانيات والسيميائيات الجنائية",
+        r2Desc: "تحليل العلامات والأدلة اللغوية والسيميائية والخطابية في السياقات الجنائية والقضائية والتداولية.",
+        r2Badge: "مؤلفات ودراسات تطبيقية",
+        r3Title: "الدراسات القرآنية والدلالية",
+        r3Desc: "أبحاث في البنية المفهومية والاكتساب المعرفي وسيرورة السياق والتحولات الدلالية عبر الزمن.",
+        r3Badge: "أبحاث محكّمة",
+        activitiesTitle: "المحاضرات والمشاركات العلمية",
+        a1Title: "المؤتمرات والندوات الدولية",
+        a1Desc: "مشاركات بحثية ومحاضرات في مؤتمرات اللغة العربية والدراسات القرآنية والعلوم الإنسانية في مصر والخارج.",
+        a2Title: "التحكيم العلمي والإشراف الأكاديمي",
+        a2Desc: "الإشراف على الرسائل العلمية ومناقشتها وتحكيم بحوث الترقية العلمية في التخصصات الأدبية والبلاغية.",
+        contactTitle: "التواصل والروابط الأكاديمية",
+        cRepoLabel: "مستودع الأعمال على GitHub",
+        cOrcidLabel: "معرّف الباحث (ORCID)",
+        cAffilLabel: "المؤسسة الأكاديمية",
+        cAffilVal: "جامعة الوادي الجديد — مصر",
+        footerText: "© أ.د. سعد محمد عبد الغفار يوسف — جميع الحقوق محفوظة"
+      },
+      en: {
+        docTitle: "Prof. Dr. Saad Abdelghaffar | أ.د. سعد محمد عبد الغفار",
+        btnText: "العربية",
+        brand: "Prof. Dr. Saad Abdelghaffar",
+        navAbout: "About",
+        navResearch: "Research & Books",
+        navActivities: "Talks & Activities",
+        navContact: "Contact",
+        heroTag: "Professor of Rhetoric & Discourse Analysis — New Valley University",
+        heroTitle: "Prof. Dr. Saad Mohamed Abdelghaffar Yousef",
+        heroSubtitle: "Full Professor in the Department of Arabic Language and Literature, Faculty of Arts, New Valley University, researching cognitive rhetoric, discourse analysis, forensic and legal linguistics, semiotics, pragmatics, and Teaching Arabic as a Foreign Language.",
+        ctaResearch: "Explore Research & Works",
+        ctaContact: "Academic Contact",
+        aboutTitle: "Academic Biography",
+        aboutText: "He earned his B.A. (1995), M.A. (2003), and Ph.D. (2008) in Arabic Language and Literature from Alexandria University, and was promoted to Full Professor at New Valley University (2024). His scholarly work bridges classical Arabic rhetoric and criticism with contemporary cognitive linguistics, semiotics, and discourse analysis, alongside international relations coordination at New Valley University and regional and international academic engagements.",
+        researchTitle: "Research Areas, Publications & Books",
+        r1Title: "Cognitive Rhetoric & Discourse Analysis",
+        r1Desc: "Investigating metaphor, conceptual structure, and context across classical Arabic, Qur'anic, and contemporary texts.",
+        r1Badge: "Rhetoric & Cognitive Linguistics",
+        r2Title: "Forensic Linguistics & Semiotics",
+        r2Desc: "Analyzing linguistic, semiotic, and discursive evidence within forensic, legal, and pragmatic contexts.",
+        r2Badge: "Books & Applied Studies",
+        r3Title: "Qur'anic & Semantic Studies",
+        r3Desc: "Research on conceptual framing, cognitive acquisition, contextual dynamics, and diachronic semantic shifts.",
+        r3Badge: "Peer-Reviewed Research",
+        activitiesTitle: "Lectures & Academic Engagements",
+        a1Title: "International Conferences & Seminars",
+        a1Desc: "Research presentations and lectures at international conferences on Arabic studies, Qur'anic scholarship, and the humanities.",
+        a2Title: "Peer Review & Thesis Supervision",
+        a2Desc: "Supervising and examining graduate theses and serving as an external reviewer for academic promotion research.",
+        contactTitle: "Contact & Academic Links",
+        cRepoLabel: "GitHub Repository",
+        cOrcidLabel: "ORCID Identifier",
+        cAffilLabel: "Academic Affiliation",
+        cAffilVal: "New Valley University — Egypt",
+        footerText: "© Prof. Dr. Saad Mohamed Abdelghaffar Yousef — All Rights Reserved"
+      }
+    };
+
+    let currentLang = "ar";
+
+    function toggleLanguage() {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      const dict = translations[currentLang];
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+      document.body.dir = currentLang === "ar" ? "rtl" : "ltr";
+      document.title = dict.docTitle;
+      document.getElementById("langToggle").textContent = dict.btnText;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+    }
+  </script>
+</body>
+</html>
